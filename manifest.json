@@ -1,0 +1,13 @@
+{
+  "name": "SMD Hot Air Rework Station",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "hot_air_station.ino.merged.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
